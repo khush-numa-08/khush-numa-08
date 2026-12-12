@@ -62,3 +62,47 @@ An Aspiring Full Stack Developer from Gujarat, India.
 </tr>
 </table>
 
+
+---
+
+## 🛠️ Languages and Tools
+
+<table border="0">
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=html" width="45"/><br>HTML
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=css" width="45"/><br>CSS
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=js" width="45"/><br>JavaScript
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=bootstrap" width="45"/><br>Bootstrap
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=react" width="45"/><br>React
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=nextjs" width="45"/><br>Next.js
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=c" width="45"/><br>C
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=cpp" width="45"/><br>C++
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=git" width="45"/><br>Git
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=github" width="45"/><br>GitHub
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=vscode" width="45"/><br>VS Code
+</td>
+</tr>
+</table>
