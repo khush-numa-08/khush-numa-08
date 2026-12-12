@@ -106,3 +106,22 @@ An Aspiring Full Stack Developer from Gujarat, India.
 </td>
 </tr>
 </table>
+
+
+
+<table style="border: none; border-collapse: collapse;">
+<tr>
+<td align="center" style="border: none;">
+<img src="https://skillicons.dev/icons?i=html" width="45"/><br>HTML
+</td>
+<td align="center" style="border: none;">
+<img src="https://skillicons.dev/icons?i=css" width="45"/><br>CSS
+</td>
+<td align="center" style="border: none;">
+<img src="https://skillicons.dev/icons?i=js" width="45"/><br>JavaScript
+</td>
+<td align="center" style="border: none;">
+<img src="https://skillicons.dev/icons?i=react" width="45"/><br>React
+</td>
+</tr>
+</table>
