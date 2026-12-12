@@ -47,6 +47,3 @@ An Aspiring Full Stack Developer from Gujarat, India.
 </p>
 
 ---
-
-
-<img src="./vscode.svg" alt="VS Code"/>
