@@ -22,7 +22,7 @@ An Aspiring Full Stack Developer from Gujarat, India.
 
 ## 🛠️ Languages and Tools
 
-<table>
+<table border="0">
 <tr>
 <td align="center">
 <img src="https://skillicons.dev/icons?i=html" width="45"/><br>HTML
