@@ -49,6 +49,4 @@ An Aspiring Full Stack Developer from Gujarat, India.
 ---
 
 
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white"/>
+<img src="./vscode.svg" alt="VS Code"/>
