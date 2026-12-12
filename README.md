@@ -34,62 +34,35 @@ An Aspiring Full Stack Developer from Gujarat, India.
 
 ---
 
-## 🛠️ Languages and Tools
 
 <div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 25px;">
-  <p>
-  <img src="https://skillicons.dev/icons?i=html" width="45"/>
-  HTML
-</p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=css" width="45"/>
-  <br>CSS
-</p>
+  <div>
+    <img src="https://skillicons.dev/icons?i=html" width="45"/>
+    <br/>
+    HTML
+  </div>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js" width="45"/>
-  <br>JavaScript
-</p>
+  <div>
+    <img src="https://skillicons.dev/icons?i=css" width="45"/>
+    <br/>
+    CSS
+  </div>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=bootstrap" width="45"/>
-  <br>Bootstrap
-</p>
+  <div>
+    <img src="https://skillicons.dev/icons?i=js" width="45"/>
+    <br/>
+    JavaScript
+  </div>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react" width="45"/>
-  <br>React
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs" width="45"/>
-  <br>Next.js
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c" width="45"/>
-  <br>C
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp" width="45"/>
-  <br>C++
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git" width="45"/>
-  <br>Git
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=github" width="45"/>
-  <br>GitHub
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode" width="45"/>
-  <br>VS Code
-</p>
+  <div>
+    <img src="https://skillicons.dev/icons?i=react" width="45"/>
+    <br/>
+    React
+  </div>
 
 </div>
+
+
+## 🛠️ Languages and Tools
+
