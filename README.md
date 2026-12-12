@@ -34,12 +34,13 @@ An Aspiring Full Stack Developer from Gujarat, India.
 
 ## 🛠️ Languages and Tools
 
-<p align="center">
+<div align="left">
+  <p>
   <img src="https://skillicons.dev/icons?i=html" width="45"/>
   <br>HTML
 </p>
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=css" width="45"/>
   <br>CSS
 </p>
@@ -88,3 +89,5 @@ An Aspiring Full Stack Developer from Gujarat, India.
   <img src="https://skillicons.dev/icons?i=vscode" width="45"/>
   <br>VS Code
 </p>
+
+</div>
