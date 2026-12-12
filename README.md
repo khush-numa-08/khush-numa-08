@@ -20,108 +20,43 @@ An Aspiring Full Stack Developer from Gujarat, India.
 
 ---
 
-## 🛠️ Languages and Tools
-
-<table border="0">
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=html" width="45"/><br>HTML
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=css" width="45"/><br>CSS
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=js" width="45"/><br>JavaScript
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=bootstrap" width="45"/><br>Bootstrap
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=react" width="45"/><br>React
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=nextjs" width="45"/><br>Next.js
-</td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=c" width="45"/><br>C
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=cpp" width="45"/><br>C++
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=git" width="45"/><br>Git
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=github" width="45"/><br>GitHub
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=vscode" width="45"/><br>VS Code
-</td>
-</tr>
-</table>
-
 
 ---
 
 ## 🛠️ Languages and Tools
 
-<table border="0">
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=html" width="45"/><br>HTML
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=css" width="45"/><br>CSS
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=js" width="45"/><br>JavaScript
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=bootstrap" width="45"/><br>Bootstrap
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=react" width="45"/><br>React
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=nextjs" width="45"/><br>Next.js
-</td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=c" width="45"/><br>C
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=cpp" width="45"/><br>C++
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=git" width="45"/><br>Git
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=github" width="45"/><br>GitHub
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=vscode" width="45"/><br>VS Code
-</td>
-</tr>
-</table>
-
-
-
-<table style="border: none; border-collapse: collapse;">
-<tr>
-<td align="center" style="border: none;">
-<img src="https://skillicons.dev/icons?i=html" width="45"/><br>HTML
-</td>
-<td align="center" style="border: none;">
-<img src="https://skillicons.dev/icons?i=css" width="45"/><br>CSS
-</td>
-<td align="center" style="border: none;">
-<img src="https://skillicons.dev/icons?i=js" width="45"/><br>JavaScript
-</td>
-<td align="center" style="border: none;">
-<img src="https://skillicons.dev/icons?i=react" width="45"/><br>React
-</td>
-</tr>
-</table>
+<p align="center">
+  <a>
+    <img src="https://img.shields.io/badge/HTML-HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  </a>
+  <a>
+    <img src="https://img.shields.io/badge/CSS-CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  </a>
+  <a>
+    <img src="https://img.shields.io/badge/JavaScript-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  </a>
+  <a>
+    <img src="https://img.shields.io/badge/Bootstrap-Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+  </a>
+  <a>
+    <img src="https://img.shields.io/badge/React-React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  </a>
+  <a>
+    <img src="https://img.shields.io/badge/Next.js-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+  </a>
+  <a>
+    <img src="https://img.shields.io/badge/C-C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+  </a>
+  <a>
+    <img src="https://img.shields.io/badge/C++-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  </a>
+  <a>
+    <img src="https://img.shields.io/badge/Git-Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  </a>
+  <a>
+    <img src="https://img.shields.io/badge/GitHub-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a>
+    <img src="https://img.shields.io/badge/VS_Code-VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  </a>
+</p>
