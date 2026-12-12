@@ -18,37 +18,6 @@ An Aspiring Full Stack Developer from Gujarat, India.
 - 😄 Pronouns: She/Her
 - ⚡ Fun fact: I love exploring websites, understanding their designs and functionality, and recreating interesting features by experimenting with code. I enjoy figuring things out on my own before turning to online resources or AI for help.
 
-
----
-
-## 🛠️ Languages and Tools
-
-<p align="center">
-  <img src="https://img.shields.io/badge/-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</p>
-
-
-
 ---
 
 ## 🛠️ Languages and Tools
