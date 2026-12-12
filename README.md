@@ -26,6 +26,8 @@ An Aspiring Full Stack Developer from Gujarat, India.
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,nextjs,c,cpp,git,github,vscode" />
+  <br>
+  <h4>HTML CSS </h4>
 </p>
 
 
@@ -37,7 +39,7 @@ An Aspiring Full Stack Developer from Gujarat, India.
 <div align="left">
   <p>
   <img src="https://skillicons.dev/icons?i=html" width="45"/>
-  <br>HTML
+  HTML
 </p>
 
 <p>
@@ -45,47 +47,47 @@ An Aspiring Full Stack Developer from Gujarat, India.
   <br>CSS
 </p>
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=js" width="45"/>
   <br>JavaScript
 </p>
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=bootstrap" width="45"/>
   <br>Bootstrap
 </p>
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=react" width="45"/>
   <br>React
 </p>
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=nextjs" width="45"/>
   <br>Next.js
 </p>
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=c" width="45"/>
   <br>C
 </p>
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=cpp" width="45"/>
   <br>C++
 </p>
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=git" width="45"/>
   <br>Git
 </p>
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=github" width="45"/>
   <br>GitHub
 </p>
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=vscode" width="45"/>
   <br>VS Code
 </p>
