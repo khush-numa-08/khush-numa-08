@@ -18,53 +18,6 @@ An Aspiring Full Stack Developer from Gujarat, India.
 - 😄 Pronouns: She/Her
 - ⚡ Fun fact: I love exploring websites, understanding their designs and functionality, and recreating interesting features by experimenting with code. I enjoy figuring things out on my own before turning to online resources or AI for help.
 
-
-
----
-
-## 🛠️ Languages and Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,nextjs,c,cpp,git,github,vscode" />
-  <br>
-  <h4>HTML CSS </h4>
-</p>
-
-
-
----
-
-
-<div align="left" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 25px;">
-
-  <div>
-    <img src="https://skillicons.dev/icons?i=html" width="45"/>
-    <br/>
-    HTML
-  </div>
-
-  <div>
-    <img src="https://skillicons.dev/icons?i=css" width="45"/>
-    <br/>
-    CSS
-  </div>
-
-  <div>
-    <img src="https://skillicons.dev/icons?i=js" width="45"/>
-    <br/>
-    JavaScript
-  </div>
-
-  <div>
-    <img src="https://skillicons.dev/icons?i=react" width="45"/>
-    <br/>
-    React
-  </div>
-
-</div>
-
-
-
 ---
 
 ## 🛠️ Languages and Tools
@@ -73,6 +26,7 @@ An Aspiring Full Stack Developer from Gujarat, India.
 <tr>
 <td align="center">
 <img src="https://skillicons.dev/icons?i=html" width="45"/><br>HTML
+  <div>![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)</div>
 </td>
 <td align="center">
 <img src="https://skillicons.dev/icons?i=css" width="45"/><br>CSS
