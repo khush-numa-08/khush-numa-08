@@ -36,7 +36,7 @@ An Aspiring Full Stack Developer from Gujarat, India.
 
 ## 🛠️ Languages and Tools
 
-<div align="left">
+<div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 25px;">
   <p>
   <img src="https://skillicons.dev/icons?i=html" width="45"/>
   HTML
