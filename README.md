@@ -53,11 +53,11 @@ An Aspiring Full Stack Developer from Gujarat, India.
 ### 1. Data-Tables
 A project focused on displaying and organizing data in tables.
 
-### **Technologies Used:** Next.js
+**Technologies Used:** Next.js
 
 🔗 [View Repository](https://github.com/khush-numa-08/Data-Tables)
 
-___
+===
 
 ### 2. Portfolio
 A personal portfolio website to showcase my profile, skills, and projects.
