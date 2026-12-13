@@ -92,4 +92,68 @@ A collection of practice work, including Login, Marksheet, and TypeScript progra
 A collection of 20 programming practice exercises.
 
 🔗 [View Repository](https://github.com/khush-numa-08/PR1.-20-Programs-)
+
+---
+
+
+---
+
+## 🚀 My Projects
+
+### 1. Data-Tables
+A project focused on displaying and organizing data in tables.
+
+**Technologies Used:** Next.js, Bootstrap
+
+🔗 [View Repository](https://github.com/khush-numa-08/Data-Tables)
+
+### 2. Portfolio
+A personal portfolio website to showcase my profile, skills, and projects.
+
+**Technologies Used:** React.js
+
+🔗 [View Repository](https://github.com/khush-numa-08/Portfolio)
+
+### 3. Scratching-React
+A collection of web development practice projects.
+
+**Technologies Used:** HTML, CSS, Bootstrap, JavaScript
+
+🔗 [View Repository](https://github.com/khush-numa-08/Scratching-React)
+
+### 4. Weather-API
+A weather application project using API integration.
+
+**Technologies Used:** HTML, CSS, Bootstrap, JavaScript
+
+🔗 [View Repository](https://github.com/khush-numa-08/Weather-API)
+
+### 5. Quiz-Application
+An interactive quiz application.
+
+**Technologies Used:** HTML, CSS, Bootstrap, JavaScript
+
+🔗 [View Repository](https://github.com/khush-numa-08/Quiz-Application)
+
+### 6. Make-Slider
+An image slider project with interactive functionality.
+
+**Technologies Used:** HTML, CSS, Bootstrap, JavaScript, TypeScript
+
+🔗 [View Repository](https://github.com/khush-numa-08/Make-Slider)
+
+### 7. Project-Day---1
+A collection of practice programs, including Login and Marksheet projects.
+
+**Technologies Used:** TypeScript
+
+🔗 [View Repository](https://github.com/khush-numa-08/Project-Day---1)
+
+### 8. PR1.-20-Programs-
+A collection of 20 programming practice programs.
+
+**Technologies Used:** To be confirmed
+
+🔗 [View Repository](https://github.com/khush-numa-08/PR1.-20-Programs-)
+
 ===
