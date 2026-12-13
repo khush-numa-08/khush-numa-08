@@ -56,8 +56,8 @@ A project focused on displaying and organizing data in tables.
 **Technologies Used:** Next.js
 
 🔗 [View Repository](https://github.com/khush-numa-08/Data-Tables)
+___
 
-===
 
 ### 2. Portfolio
 A personal portfolio website to showcase my profile, skills, and projects.
@@ -65,7 +65,7 @@ A personal portfolio website to showcase my profile, skills, and projects.
 **Technologies Used:** React.js
 
 🔗 [View Repository](https://github.com/khush-numa-08/Portfolio)
-
+___
 
 
 ### 3. Scratching-React
@@ -74,6 +74,8 @@ A collection of web development practice projects.
 **Technologies Used:** HTML, CSS, Bootstrap, JavaScript
 
 🔗 [View Repository](https://github.com/khush-numa-08/Scratching-React)
+___
+
 
 ### 4. Weather-API
 A weather application project using API integration.
@@ -81,6 +83,8 @@ A weather application project using API integration.
 **Technologies Used:** HTML, CSS, Bootstrap, JavaScript
 
 🔗 [View Repository](https://github.com/khush-numa-08/Weather-API)
+___
+
 
 ### 5. Quiz-Application
 An interactive quiz application.
@@ -88,6 +92,8 @@ An interactive quiz application.
 **Technologies Used:** HTML, CSS, Bootstrap, JavaScript
 
 🔗 [View Repository](https://github.com/khush-numa-08/Quiz-Application)
+___
+
 
 ### 6. Make-Slider
 An image slider project with interactive functionality.
@@ -95,6 +101,8 @@ An image slider project with interactive functionality.
 **Technologies Used:** HTML, CSS, Bootstrap, JavaScript, TypeScript
 
 🔗 [View Repository](https://github.com/khush-numa-08/Make-Slider)
+___
+
 
 ### 7. Project-Day---1
 A collection of practice programs, including Login and Marksheet projects.
@@ -102,11 +110,16 @@ A collection of practice programs, including Login and Marksheet projects.
 **Technologies Used:** TypeScript
 
 🔗 [View Repository](https://github.com/khush-numa-08/Project-Day---1)
+___
+
 
 ### 8. PR1.-20-Programs-
 A collection of 20 programming practice programs.
 
 **Technologies Used:** To be confirmed
+___
+
+---
 
 🔗 [View Repository](https://github.com/khush-numa-08/PR1.-20-Programs-)
 
