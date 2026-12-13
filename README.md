@@ -47,3 +47,49 @@ An Aspiring Full Stack Developer from Gujarat, India.
 </p>
 
 ---
+
+
+---
+
+## 🚀 My Projects
+
+### 1. Data Tables
+A project focused on displaying and organizing data in a tabular format.
+
+🔗 [View Repository](https://github.com/khush-numa-08/Data-Tables)
+
+### 2. Personal Portfolio
+A personal portfolio website to showcase my profile, skills, and web development journey.
+
+🔗 [View Repository](https://github.com/khush-numa-08/Portfolio)
+
+### 3. React Practice Projects
+A collection of React practice projects, including Counter, Movie API, and Product API examples.
+
+🔗 [View Repository](https://github.com/khush-numa-08/Scratching-React)
+
+### 4. Weather API
+A project based on working with weather API data.
+
+🔗 [View Repository](https://github.com/khush-numa-08/Weather-API)
+
+### 5. Quiz Application
+A quiz application project built with HTML and JavaScript files.
+
+🔗 [View Repository](https://github.com/khush-numa-08/Quiz-Application)
+
+### 6. Image Slider
+A project for creating an image slider.
+
+🔗 [View Repository](https://github.com/khush-numa-08/Make-Slider)
+
+### 7. Project Day 1
+A collection of practice work, including Login, Marksheet, and TypeScript programs.
+
+🔗 [View Repository](https://github.com/khush-numa-08/Project-Day---1)
+
+### 8. 20 TypeScript Programs
+A collection of 20 programming practice exercises.
+
+🔗 [View Repository](https://github.com/khush-numa-08/PR1.-20-Programs-)
+===
