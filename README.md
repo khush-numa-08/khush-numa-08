@@ -82,3 +82,74 @@ An Aspiring Full Stack Developer from Gujarat, India.
   &nbsp;
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white&borderRadius=10"/>
 </p>
+---
+
+
+
+---
+
+## 💻 Languages
+
+<p align="center">
+  <svg width="110" height="40" viewBox="0 0 110 40">
+    <rect width="110" height="40" rx="10" fill="#E34F26"/>
+    <text x="55" y="25" text-anchor="middle" fill="white" font-size="15" font-family="Arial">HTML</text>
+  </svg>
+  &nbsp;
+  <svg width="100" height="40" viewBox="0 0 100 40">
+    <rect width="100" height="40" rx="10" fill="#1572B6"/>
+    <text x="50" y="25" text-anchor="middle" fill="white" font-size="15" font-family="Arial">CSS</text>
+  </svg>
+  &nbsp;
+  <svg width="140" height="40" viewBox="0 0 140 40">
+    <rect width="140" height="40" rx="10" fill="#F7DF1E"/>
+    <text x="70" y="25" text-anchor="middle" fill="black" font-size="15" font-family="Arial">JavaScript</text>
+  </svg>
+  &nbsp;
+  <svg width="65" height="40" viewBox="0 0 65 40">
+    <rect width="65" height="40" rx="10" fill="#A8B9CC"/>
+    <text x="32" y="25" text-anchor="middle" fill="black" font-size="15" font-family="Arial">C</text>
+  </svg>
+  &nbsp;
+  <svg width="75" height="40" viewBox="0 0 75 40">
+    <rect width="75" height="40" rx="10" fill="#00599C"/>
+    <text x="37" y="25" text-anchor="middle" fill="white" font-size="15" font-family="Arial">C++</text>
+  </svg>
+</p>
+
+---
+
+## 🛠️ Tools & Technologies
+
+<p align="center">
+  <svg width="125" height="40" viewBox="0 0 125 40">
+    <rect width="125" height="40" rx="10" fill="#7952B3"/>
+    <text x="62" y="25" text-anchor="middle" fill="white" font-size="15" font-family="Arial">Bootstrap</text>
+  </svg>
+  &nbsp;
+  <svg width="100" height="40" viewBox="0 0 100 40">
+    <rect width="100" height="40" rx="10" fill="#61DAFB"/>
+    <text x="50" y="25" text-anchor="middle" fill="black" font-size="15" font-family="Arial">React</text>
+  </svg>
+  &nbsp;
+  <svg width="110" height="40" viewBox="0 0 110 40">
+    <rect width="110" height="40" rx="10" fill="#000000"/>
+    <text x="55" y="25" text-anchor="middle" fill="white" font-size="15" font-family="Arial">Next.js</text>
+  </svg>
+  &nbsp;
+  <svg width="75" height="40" viewBox="0 0 75 40">
+    <rect width="75" height="40" rx="10" fill="#F05032"/>
+    <text x="37" y="25" text-anchor="middle" fill="white" font-size="15" font-family="Arial">Git</text>
+  </svg>
+  &nbsp;
+  <svg width="95" height="40" viewBox="0 0 95 40">
+    <rect width="95" height="40" rx="10" fill="#181717"/>
+    <text x="47" y="25" text-anchor="middle" fill="white" font-size="15" font-family="Arial">GitHub</text>
+  </svg>
+  &nbsp;
+  <svg width="110" height="40" viewBox="0 0 110 40">
+    <rect width="110" height="40" rx="10" fill="#007ACC"/>
+    <text x="55" y="25" text-anchor="middle" fill="white" font-size="15" font-family="Arial">VS Code</text>
+  </svg>
+</p>
+---
