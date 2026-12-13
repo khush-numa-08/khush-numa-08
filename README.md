@@ -116,11 +116,10 @@ ___
 ### 8. PR1.-20-Programs-
 A collection of 20 programming practice programs.
 
-**Technologies Used:** To be confirmed
-___
-
----
+**Technologies Used:** TypeScript
 
 🔗 [View Repository](https://github.com/khush-numa-08/PR1.-20-Programs-)
+___
+
 
 ---
