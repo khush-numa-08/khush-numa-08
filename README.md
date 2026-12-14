@@ -134,4 +134,4 @@ ___
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khush-numa-08&layout=compact&theme=tokyonight&hide_border=true&border_radius=10"/>
-</p>]
+</p>](url)
