@@ -137,8 +137,25 @@ ___
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
+
 ---
 
+## 🏅 Experience & Achievements
+
+- 🎓 **Education** — Currently pursuing 12th Commerce through NIOS.
+- 💻 **Full Stack Development** — Learning at Red & White Skill Education.
+- 🚀 **Web Development Projects** — Built multiple practice projects using HTML, CSS, Bootstrap, JavaScript, React.js and Next.js.
+- ⚛️ **Frontend Development** — Learning React.js and Next.js.
+- 📂 **GitHub** — Regularly uploading and maintaining coding projects.
+- 💡 **Programming** — Practicing C and C++ programming.
+
+---
+
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=khush-numa-08&label=Profile%20Views&color=blue&style=for-the-badge" alt="Profile Views" />
+</p>
 
 <!--## 📈 GitHub Activity Graph
 
@@ -148,12 +165,6 @@ ___
 
 
 ---
-
-## 👀 Profile Visitors
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=khush-numa-08&label=Profile%20Views&color=blue&style=for-the-badge" alt="Profile Views" />
-</p>
 
 ## 📊 GitHub Stats
 
