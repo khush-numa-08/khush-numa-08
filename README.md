@@ -13,14 +13,14 @@ An Aspiring Full Stack Developer from Gujarat, India.
 ## 🙋‍♀️ About Me
 
 - 🔭 I'm currently working on personal web development projects.
-- 🌱 I'm currently learning JavaScript, React.js, and Next.js as part of my Full Stack Development journey.
-- 💻 I've learned HTML, CSS, C, C++, and JavaScript.
+- 💻 I've learned HTML, CSS, C, C++, JavaScript, and Bootstrap.
+- 🌱 Currently learning React.js and Next.js.
 - 📚 I'm always exploring new technologies and discovering how websites work behind the scenes.
 - 👯 I'm looking to collaborate on beginner-friendly web development projects.
 - 🤔 I'm always looking for ways to improve my problem-solving skills.
 - 📫 Reach me at: [khushnumafullstuck@gmail.com](mailto:khushnumafullstuck@gmail.com)
 - 😄 Pronouns: She/Her
-- ⚡ Fun fact: I love exploring websites, understanding their designs and functionality, and recreating interesting features by experimenting with code. I enjoy figuring things out on my own before turning to online resources or AI for help.
+- ⚡ Fun fact: I love exploring websites and recreating interesting features through code.
 
 ---
 
@@ -82,7 +82,7 @@ ___
 
 
 ### 4. Weather-API
-A weather application project using API integration.
+A weather application that fetches and displays weather information using an API.
 
 **Technologies Used:** HTML, CSS, Bootstrap, JavaScript
 
@@ -149,7 +149,6 @@ ___
 - 🎓 **Education** — Currently pursuing 12th Commerce through NIOS.
 - 💻 **Full Stack Development** — Learning at Red & White Skill Education.
 - 🚀 **Web Development Projects** — Built multiple practice projects using HTML, CSS, Bootstrap, JavaScript, React.js and Next.js.
-- ⚛️ **Frontend Development** — Learning React.js and Next.js.
 - 📂 **GitHub** — Regularly uploading and maintaining coding projects.
 - 💡 **Programming** — Practicing C and C++ programming.
 
