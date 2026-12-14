@@ -122,9 +122,10 @@ A collection of 20 programming practice programs.
 ___
 
 
+
 ---
 
-
+[[## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=khush-numa-08&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" height="165"/>
@@ -133,4 +134,4 @@ ___
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khush-numa-08&layout=compact&theme=tokyonight&hide_border=true&border_radius=10"/>
-</p>
+</p>](url)[](url)](url)
