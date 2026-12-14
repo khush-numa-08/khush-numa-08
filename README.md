@@ -122,16 +122,12 @@ A collection of 20 programming practice programs.
 ___
 
 
-
 ---
 
-
----
-
-## 🏆 GitHub Trophies
+## 📈 GitHub Activity Graph
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=khush-numa-08&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=khush-numa-08&theme=tokyo-night&hide_border=true&radius=10" width="100%" />
 </p>
 
 
@@ -144,5 +140,12 @@ ___
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khush-numa-08&layout=compact&theme=tokyonight&hide_border=true&border_radius=10"/>
-</p> --!>
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=khush-numa-08&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%" />
+</p>
+--!>
 
