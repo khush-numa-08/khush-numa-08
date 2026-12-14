@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="github-banner.webp" width="100%" alt="Full Stack Web Developer Banner"/>
+</p>
+
 ## 👩‍💻 Hey, I'm Khushnuma!
 
 An Aspiring Full Stack Developer from Gujarat, India.
