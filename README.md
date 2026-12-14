@@ -124,7 +124,27 @@ ___
 
 ---
 
-## 📈 GitHub Activity Graph
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/khush-numa-08" style="text-decoration:none;">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" style="display:block;"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/khushnuma08/" style="text-decoration:none;">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" style="display:block;"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:khushnumafullstuck@gmail.com" style="text-decoration:none;">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" style="display:block;"/>
+  </a>
+</p>
+
+
+
+---
+
+<!--## 📈 GitHub Activity Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=khush-numa-08&theme=tokyo-night&hide_border=true&radius=10" width="100%" />
@@ -139,31 +159,7 @@ ___
   <img src="https://komarev.com/ghpvc/?username=khush-numa-08&label=Profile%20Views&color=blue&style=for-the-badge" alt="Profile Views" />
 </p>
 
-
-
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/khush-numa-08">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/khushnuma08/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:khushnumafullstuck@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
-
-
-
-<!-- ## 📊 GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=khush-numa-08&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" height="165"/>
